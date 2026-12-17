@@ -1,0 +1,25 @@
+{
+  "version": "0.49.0",
+  "description": "Management for Nebula overlay networks: the agent, the CLI, the TUI, the web GUI and the tray",
+  "homepage": "https://github.com/scm2342/magrathea",
+  "license": "MIT|Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/scm2342/magrathea/releases/download/v0.49.0/magrathea-0.49.0-windows-amd64.zip",
+      "hash": "23f412d6c86af2446bf27cc716b4e317bb1e5cf8132e9305a3787ce3adbbb709",
+      "extract_dir": "magrathea-0.49.0-windows-amd64"
+    },
+    "arm64": {
+      "url": "https://github.com/scm2342/magrathea/releases/download/v0.49.0/magrathea-0.49.0-windows-arm64.zip",
+      "hash": "32a22bae948c1c7de1979e6f9dba6693b9ee3eb44bb19ee34d18ee1f51083a6c",
+      "extract_dir": "magrathea-0.49.0-windows-arm64"
+    }
+  },
+  "bin": "magrathea.exe",
+  "notes": [
+    "The device services run from a copy in %ProgramFiles%\\Magrathea. In a terminal as administrator run:",
+    "& \"$(scoop prefix magrathea)\\magrathea.exe\" install",
+    "Run it again after each scoop update (the full path: magrathea alone finds the installed copy first).",
+    "Then join the network: magrathea join <invitation>"
+  ]
+}
