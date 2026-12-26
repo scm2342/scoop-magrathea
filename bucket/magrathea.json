@@ -1,18 +1,18 @@
 {
-  "version": "0.54.0",
+  "version": "0.55.0",
   "description": "Management for Nebula overlay networks: the agent, the CLI, the TUI, the web GUI and the tray",
   "homepage": "https://github.com/scm2342/magrathea",
   "license": "MIT|Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/scm2342/magrathea/releases/download/v0.54.0/magrathea-0.54.0-windows-amd64.zip",
-      "hash": "86e8a3b13bc91ffd872cff4c0b475fc8384a125dee54991d3fceee5283e0e5e4",
-      "extract_dir": "magrathea-0.54.0-windows-amd64"
+      "url": "https://github.com/scm2342/magrathea/releases/download/v0.55.0/magrathea-0.55.0-windows-amd64.zip",
+      "hash": "2c660c7345926539266338cccf96e0bec44f8fe08005ec55d659348dc5e4f8f4",
+      "extract_dir": "magrathea-0.55.0-windows-amd64"
     },
     "arm64": {
-      "url": "https://github.com/scm2342/magrathea/releases/download/v0.54.0/magrathea-0.54.0-windows-arm64.zip",
-      "hash": "fa12e2c2a34b72493076fdbac10d4bcba1244176271f9119d1f6c013037f3df0",
-      "extract_dir": "magrathea-0.54.0-windows-arm64"
+      "url": "https://github.com/scm2342/magrathea/releases/download/v0.55.0/magrathea-0.55.0-windows-arm64.zip",
+      "hash": "577e0d35c299dd89918091d8524dcf13cd1418fbb716c54cfd9c8a50d5c60191",
+      "extract_dir": "magrathea-0.55.0-windows-arm64"
     }
   },
   "bin": "magrathea.exe",
